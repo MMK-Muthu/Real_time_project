@@ -1,0 +1,64 @@
+{
+  "features": [
+    {
+      "title": "Adaptive mock interviews",
+      "description": "Timed sessions with camera-ready layout, voice capture, and rubric-aligned scoring.",
+      "icon": "HiSparkles"
+    },
+    {
+      "title": "AI coach that understands context",
+      "description": "Refine answers, simplify explanations, and get role-specific prompts instantly.",
+      "icon": "HiCpuChip"
+    },
+    {
+      "title": "Company playbooks",
+      "description": "Curated arcs for FAANG and high-growth startups with experience-level filters.",
+      "icon": "HiBuildingOffice2"
+    },
+    {
+      "title": "Resume intelligence",
+      "description": "ATS scoring, skill graphing, and prioritized suggestions before you apply.",
+      "icon": "HiDocumentMagnifyingGlass"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "PrepAI shortened my onsite prep from weeks to days—the dashboard makes gaps obvious.",
+      "name": "Elena Park",
+      "role": "Senior Frontend Engineer"
+    },
+    {
+      "quote": "The question bank with difficulty calibration matches what I saw in real loops.",
+      "name": "Marcus Reid",
+      "role": "Backend Engineer → Staff offer"
+    },
+    {
+      "quote": "Mock mode feels like a real panel—timer stress without the awkward Zoom silence.",
+      "name": "Priya Natarajan",
+      "role": "New grad, FAANG"
+    }
+  ],
+  "pricing": [
+    {
+      "name": "Starter",
+      "price": "$0",
+      "description": "Core questions, limited AI, weekly mock cap",
+      "highlight": false,
+      "features": ["50 curated questions", "1 mock / week", "Community support"]
+    },
+    {
+      "name": "Pro",
+      "price": "$29",
+      "description": "Full AI suite, analytics, resume passes",
+      "highlight": true,
+      "features": ["Unlimited AI rewrites", "10 mocks / month", "Resume analyzer", "Company tracks"]
+    },
+    {
+      "name": "Team",
+      "price": "Let’s talk",
+      "description": "Coach seats, SSO, and hiring analytics",
+      "highlight": false,
+      "features": ["Shared playbooks", "Admin insights", "SLA & security review"]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "co-google",
+    "name": "Google",
+    "slug": "google",
+    "logoLetter": "G",
+    "accent": "from-blue-500 to-emerald-400",
+    "totalQuestions": 1284,
+    "recentInterviews": 312,
+    "topTopics": [
+      { "name": "Algorithms", "count": 420 },
+      { "name": "System Design", "count": 260 },
+      { "name": "Behavioral", "count": 180 }
+    ],
+    "timeline": [
+      { "month": "Jan", "count": 58, "sentiment": "positive" },
+      { "month": "Feb", "count": 62, "sentiment": "neutral" },
+      { "month": "Mar", "count": 71, "sentiment": "positive" },
+      { "month": "Apr", "count": 68, "sentiment": "mixed" }
+    ]
+  },
+  {
+    "id": "co-amazon",
+    "name": "Amazon",
+    "slug": "amazon",
+    "logoLetter": "A",
+    "accent": "from-amber-500 to-orange-600",
+    "totalQuestions": 967,
+    "recentInterviews": 240,
+    "topTopics": [
+      { "name": "Leadership Principles", "count": 310 },
+      { "name": "DS&A", "count": 280 },
+      { "name": "OOP", "count": 150 }
+    ],
+    "timeline": [
+      { "month": "Jan", "count": 44, "sentiment": "positive" },
+      { "month": "Feb", "count": 52, "sentiment": "positive" },
+      { "month": "Mar", "count": 49, "sentiment": "neutral" },
+      { "month": "Apr", "count": 55, "sentiment": "positive" }
+    ]
+  },
+  {
+    "id": "co-microsoft",
+    "name": "Microsoft",
+    "slug": "microsoft",
+    "logoLetter": "M",
+    "accent": "from-sky-500 to-indigo-600",
+    "totalQuestions": 754,
+    "recentInterviews": 188,
+    "topTopics": [
+      { "name": ".NET / Azure", "count": 210 },
+      { "name": "System Design", "count": 175 },
+      { "name": "Behavioral", "count": 160 }
+    ],
+    "timeline": [
+      { "month": "Jan", "count": 38, "sentiment": "neutral" },
+      { "month": "Feb", "count": 41, "sentiment": "positive" },
+      { "month": "Mar", "count": 46, "sentiment": "positive" },
+      { "month": "Apr", "count": 43, "sentiment": "neutral" }
+    ]
+  },
+  {
+    "id": "co-meta",
+    "name": "Meta",
+    "slug": "meta",
+    "logoLetter": "∞",
+    "accent": "from-indigo-500 to-fuchsia-500",
+    "totalQuestions": 891,
+    "recentInterviews": 221,
+    "topTopics": [
+      { "name": "React", "count": 240 },
+      { "name": "ML Fundamentals", "count": 190 },
+      { "name": "Product Sense", "count": 140 }
+    ],
+    "timeline": [
+      { "month": "Jan", "count": 51, "sentiment": "positive" },
+      { "month": "Feb", "count": 48, "sentiment": "mixed" },
+      { "month": "Mar", "count": 55, "sentiment": "positive" },
+      { "month": "Apr", "count": 59, "sentiment": "positive" }
+    ]
+  }
+]

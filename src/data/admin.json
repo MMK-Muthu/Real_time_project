@@ -1,0 +1,19 @@
+{
+  "users": [
+    { "id": "u1", "name": "Alex Johnson", "email": "alex@example.com", "role": "pro", "joined": "2025-11-02", "status": "active" },
+    { "id": "u2", "name": "Sam Rivera", "email": "sam@example.com", "role": "user", "joined": "2025-12-18", "status": "active" },
+    { "id": "u3", "name": "Taylor Chen", "email": "taylor@example.com", "role": "admin", "joined": "2024-08-04", "status": "active" },
+    { "id": "u4", "name": "Jordan Lee", "email": "jordan@example.com", "role": "user", "joined": "2025-09-22", "status": "suspended" }
+  ],
+  "questionsAdmin": [
+    { "id": "q-react-001", "title": "Explain React reconciliation", "technology": "React", "difficulty": "Medium", "updated": "2026-04-12" },
+    { "id": "q-js-001", "title": "Event loop & microtasks", "technology": "JavaScript", "difficulty": "Hard", "updated": "2026-03-02" },
+    { "id": "q-sys-001", "title": "Design a URL shortener", "technology": "System Design", "difficulty": "Hard", "updated": "2026-05-01" },
+    { "id": "q-behavior-001", "title": "Conflict with a stakeholder", "technology": "Behavioral", "difficulty": "Medium", "updated": "2026-01-20" }
+  ],
+  "metrics": [
+    { "label": "DAU", "value": "18.4k", "delta": "+12%" },
+    { "label": "Mocks run", "value": "46.2k", "delta": "+8%" },
+    { "label": "AI tokens", "value": "1.2B", "delta": "+24%" }
+  ]
+}
